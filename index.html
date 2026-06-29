@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <title>Book Reader Survey</title>
+</head>
+
+<body>
+
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-icon"><i class="fas fa-book-open"></i></div>
+            <h1>Reading <span>Survey</span></h1>
+            <p>Tell us about your reading life — your habits, favorites, and the stories that move you.</p>
+            <div class="hero-divider">
+                <span></span><i class="fas fa-feather-alt"></i><span></span>
+            </div>
+        </div>
+        <!-- <div class="scroll-hint">
+            <span>Scroll to begin</span>
+            <i class="fas fa-chevron-down"></i>
+        </div> -->
+    </header>
+
+    <main class="container">
+        <form id="sheet-form"
+            action="https://script.google.com/macros/s/AKfycbxHYxtMn1WIx_avfhOiB32-e8C4I66vLfKpzERYHcdywU2W3BNx55CtoR7V1TeH677-/exec"
+            method="post">
+
+            <!-- Timestamp — auto-filled by JS before submit -->
+            <input type="hidden" name="data[Timestamp]" id="timestamp-field">
+
+            <!--Section 1: Personal Info-->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">01</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-user-circle"></i> Personal Information</p>
+                        <h2>Tell us about <span>yourself</span></h2>
+                    </div>
+                </div>
+
+                <div class="fields-grid">
+                    <div class="field-group">
+                        <label><i class="fas fa-signature"></i> Full Name</label>
+                        <div class="input-wrap">
+                            <input type="text" placeholder="Your name..." name="data[Name]">
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label><i class="fas fa-birthday-cake"></i> Age</label>
+                        <div class="input-wrap">
+                            <input type="text" placeholder="Your age..." name="data[Age]">
+                        </div>
+                    </div>
+                    <div class="field-group full-width">
+                        <label><i class="fas fa-envelope"></i> Email Address</label>
+                        <div class="input-wrap">
+                            <input type="text" placeholder="your@email.com" name="data[Email]">
+                        </div>
+                    </div>
+                    <div class="field-group full-width">
+                        <label><i class="fas fa-venus-mars"></i> Gender</label>
+                        <div class="pill-radio-group">
+                            <label class="pill-radio">
+                                <input type="radio" name="data[Gender]" value="Male">
+                                <span><i class="fas fa-mars"></i> Male</span>
+                            </label>
+                            <label class="pill-radio">
+                                <input type="radio" name="data[Gender]" value="Female">
+                                <span><i class="fas fa-venus"></i> Female</span>
+                            </label>
+                            <label class="pill-radio">
+                                <input type="radio" name="data[Gender]" value="Other">
+                                <span><i class="fas fa-genderless"></i> Other</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Section 2: Reading Habits-->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">02</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-book"></i> Reading Habits</p>
+                        <h2>Your reading <span>routine</span></h2>
+                    </div>
+                </div>
+
+                <div class="habit-block">
+                    <p class="question-label"><i class="fas fa-calendar-alt"></i> How often do you read books?</p>
+                    <div class="pill-radio-group">
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Frequency]" value="Daily">
+                            <span><i class="fas fa-sun"></i> Daily</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Frequency]" value="Weekly">
+                            <span><i class="fas fa-calendar-week"></i> Weekly</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Frequency]" value="Monthly">
+                            <span><i class="fas fa-calendar"></i> Monthly</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Frequency]" value="Rarely">
+                            <span><i class="fas fa-moon"></i> Rarely</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Frequency]" value="Never">
+                            <span><i class="fas fa-times-circle"></i> Never</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="habit-block">
+                    <p class="question-label"><i class="fas fa-layer-group"></i> How many books per month?</p>
+                    <div class="pill-radio-group">
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Book Frequency]" value="0-2">
+                            <span>0 – 2</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Book Frequency]" value="3-5">
+                            <span>3 – 5</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Book Frequency]" value="6-8">
+                            <span>6 – 8</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Book Frequency]" value="9+">
+                            <span>9 +</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="habit-block">
+                    <p class="question-label"><i class="fas fa-clock"></i> Daily reading time?</p>
+                    <div class="pill-radio-group">
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Time]" value="Less than 30 minutes">
+                            <span><i class="fas fa-hourglass-start"></i> &lt; 30 min</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Time]" value="30 minutes to 1 hour">
+                            <span><i class="fas fa-hourglass-half"></i> 30 min – 1 hr</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Time]" value="1 to 2 hours">
+                            <span><i class="fas fa-hourglass-end"></i> 1 – 2 hrs</span>
+                        </label>
+                        <label class="pill-radio">
+                            <input type="radio" name="data[Reading Time]" value="More than 2 hours">
+                            <span><i class="fas fa-hourglass-end"></i> More than 2 hrs</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Fantasy Romance -->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">03</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-dragon"></i> Fantasy Romance (Romantasy)</p>
+                        <h2>Pick your <span>favorites</span></h2>
+                    </div>
+                </div>
+                <p class="section-desc">Select all the Romantasy titles you love or are currently reading.</p>
+
+                <div class="book-grid">
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Romance Fantasy Pick]"
+                            value="A Court of Thorns and Roses (ACOTAR) Series by Sarah J. Maas">
+                        <div class="book-cover acotar">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <img src="assets/acotar.jpg" alt="ACOTAR Icon" class="book-icon-img">
+                                <span class="book-abbr">ACOTAR</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>A Court of Thorns and Roses</h4>
+                            <p>Sarah J. Maas</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Romance Fantasy Pick]"
+                            value="From Blood and Ash by Jennifer L. Armentrout">
+                        <div class="book-cover fba">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-tint"></i>
+                                <span class="book-abbr">FBA</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>From Blood and Ash</h4>
+                            <p>Jennifer L. Armentrout</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Romance Fantasy Pick]"
+                            value="What Lies Beyond the Veil by Harper L. Woods">
+                        <div class="book-cover wlbv">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-eye"></i>
+                                <span class="book-abbr">WLBV</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>What Lies Beyond the Veil</h4>
+                            <p>Harper L. Woods</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Romance Fantasy Pick]"
+                            value="The Cruel Prince by Holly Black">
+                        <div class="book-cover tcp">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-crown"></i>
+                                <span class="book-abbr">TCP</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Cruel Prince</h4>
+                            <p>Holly Black</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Romance Fantasy Pick]"
+                            value="The Shadows Between Us by Tricia Levenseller">
+                        <div class="book-cover tsbu">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-moon"></i>
+                                <span class="book-abbr">TSBU</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Shadows Between Us</h4>
+                            <p>Tricia Levenseller</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Romance Fantasy Pick]" value="Fourth Wing by Rebecca Yarros">
+                        <div class="book-cover fw">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-fire"></i>
+                                <span class="book-abbr">FW</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>Fourth Wing</h4>
+                            <p>Rebecca Yarros</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+                </div>
+
+                <div class="field-group" style="margin-top:24px">
+                    <label><i class="fas fa-pencil-alt"></i> Other (please specify)</label>
+                    <div class="input-wrap">
+                        <input type="text" name="data[Romance Fantasy Pick Other]" placeholder="Enter another title...">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Dark Romance -->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">04</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-heart"></i> Dark Romance</p>
+                        <h2>Your dark <span>reads</span></h2>
+                    </div>
+                </div>
+                <p class="section-desc">Select all the Dark Romance titles you love or are currently reading.</p>
+
+                <div class="book-grid">
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Dark Romance Pick]" value="The Siren by Tiffany Reisz">
+                        <div class="book-cover siren">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-water"></i>
+                                <span class="book-abbr">Siren</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Siren</h4>
+                            <p>Tiffany Reisz</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Dark Romance Pick]" value="Twisted Love by Ana Huang">
+                        <div class="book-cover tl">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-bolt"></i>
+                                <span class="book-abbr">TL</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>Twisted Love</h4>
+                            <p>Ana Huang</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Dark Romance Pick]" value="The Kiss Quotient by Helen Hoang">
+                        <div class="book-cover tkq">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-heart"></i>
+                                <span class="book-abbr">TKQ</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Kiss Quotient</h4>
+                            <p>Helen Hoang</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Dark Romance Pick]"
+                            value="The Spanish Love Deception by Elena Armas">
+                        <div class="book-cover sld">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span class="book-abbr">SLD</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Spanish Love Deception</h4>
+                            <p>Elena Armas</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Dark Romance Pick]"
+                            value="The Love Hypothesis by Ali Hazelwood">
+                        <div class="book-cover tlh">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-flask"></i>
+                                <span class="book-abbr">TLH</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Love Hypothesis</h4>
+                            <p>Ali Hazelwood</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Dark Romance Pick]"
+                            value="The Heart Principle by Helen Hoang">
+                        <div class="book-cover thp">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-heartbeat"></i>
+                                <span class="book-abbr">THP</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Heart Principle</h4>
+                            <p>Helen Hoang</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+                </div>
+
+                <div class="field-group" style="margin-top:24px">
+                    <label><i class="fas fa-pencil-alt"></i> Other (please specify)</label>
+                    <div class="input-wrap">
+                        <input type="text" name="data[Dark Romance Pick Other]" placeholder="Enter another title...">
+                    </div>
+                </div>
+            </section>
+
+            <!--Section 5: Young Adult-->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">05</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-star"></i> Young Adult</p>
+                        <h2>YA <span>picks</span></h2>
+                    </div>
+                </div>
+                <p class="section-desc">Select all the Young Adult titles you love or are currently reading.</p>
+
+                <div class="book-grid">
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Young Adult Pick]"
+                            value="The Fault in Our Stars by John Green">
+                        <div class="book-cover tfios">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-star"></i>
+                                <span class="book-abbr">TFIOS</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Fault in Our Stars</h4>
+                            <p>John Green</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Young Adult Pick]" value="Divergent by Veronica Roth">
+                        <div class="book-cover div">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-layer-group"></i>
+                                <span class="book-abbr">DIV</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>Divergent</h4>
+                            <p>Veronica Roth</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Young Adult Pick]" value="The Hate U Give by Angie Thomas">
+                        <div class="book-cover thug">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-fist-raised"></i>
+                                <span class="book-abbr">THUG</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>The Hate U Give</h4>
+                            <p>Angie Thomas</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Young Adult Pick]"
+                            value="Children of Blood and Bone by Tomi Adeyemi">
+                        <div class="book-cover cobb">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-bone"></i>
+                                <span class="book-abbr">COBB</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>Children of Blood and Bone</h4>
+                            <p>Tomi Adeyemi</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+
+                    <label class="book-card">
+                        <input type="checkbox" name="data[Young Adult Pick]" value="Cinder by Marissa Meyer">
+                        <div class="book-cover cin">
+                            <div class="book-spine"></div>
+                            <div class="book-cover-inner">
+                                <i class="fas fa-robot"></i>
+                                <span class="book-abbr">CIN</span>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>Cinder</h4>
+                            <p>Marissa Meyer</p>
+                        </div>
+                        <div class="check-badge"><i class="fas fa-check"></i></div>
+                    </label>
+                </div>
+
+                <div class="field-group" style="margin-top:24px">
+                    <label><i class="fas fa-pencil-alt"></i> Other (please specify)</label>
+                    <div class="input-wrap">
+                        <input type="text" name="data[Young Adult Pick Other]" placeholder="Enter another title...">
+                    </div>
+                </div>
+            </section>
+
+            <!--Section 6: Preferences-->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">06</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-sliders-h"></i> Reader Preferences</p>
+                        <h2>Your reading <span>style</span></h2>
+                    </div>
+                </div>
+
+                <div class="fields-grid">
+                    <div class="field-group">
+                        <label><i class="fas fa-tablet-alt"></i> Preferred Format</label>
+                        <div class="select-wrap">
+                            <select name="data[Reading Format]" id="readingFormat">
+                                <option value="">Choose a format...</option>
+                                <option value="Physical Books">Physical Books</option>
+                                <option value="E-books">E-books</option>
+                                <option value="Audiobooks">Audiobooks</option>
+                                <option value="Online Articles">Online Articles</option>
+                            </select>
+                            <i class="fas fa-chevron-down select-arrow"></i>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label><i class="fas fa-bookmark"></i> Favorite Genre</label>
+                        <div class="select-wrap">
+                            <select name="data[Favorite Genre]" id="readingGenre">
+                                <option value="">Choose a genre...</option>
+                                <option value="Fiction">Fiction</option>
+                                <option value="Romance">Romance</option>
+                                <option value="Non-fiction">Non-fiction</option>
+                                <option value="Mystery">Mystery</option>
+                                <option value="Science Fiction">Science Fiction</option>
+                                <option value="Fantasy">Fantasy</option>
+                                <option value="Biography">Biography</option>
+                                <option value="Self-help">Self-help</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <i class="fas fa-chevron-down select-arrow"></i>
+                        </div>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label><i class="fas fa-lightbulb"></i> Primary Reading Purpose</label>
+                        <div class="select-wrap">
+                            <select name="data[Reading Purpose]" id="readingPurpose">
+                                <option value="">Choose a purpose...</option>
+                                <option value="Entertainment">Entertainment</option>
+                                <option value="Education">Education</option>
+                                <option value="Professional Development">Professional Development</option>
+                                <option value="Personal Growth">Personal Growth</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <i class="fas fa-chevron-down select-arrow"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Section 7: Comments-->
+            <section class="form-section reveal">
+                <div class="section-header">
+                    <div class="section-num">07</div>
+                    <div>
+                        <p class="section-tag"><i class="fas fa-comment-alt"></i> Final Thoughts</p>
+                        <h2>Any <span>comments?</span></h2>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label><i class="fas fa-pen-nib"></i> Share your thoughts</label>
+                    <div class="input-wrap">
+                        <textarea name="data[Message]"
+                            placeholder="Write your comments, book recommendations, or anything else here..."></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Submit -->
+            <div class="submit-wrap reveal">
+                <div class="submit-deco">
+                    <span></span><i class="fas fa-book-heart"></i><span></span>
+                </div>
+                <p>Thank you for sharing your reading story with us!</p>
+                <button type="button" class="submit-btn" onclick="submitForm()">
+                    <i class="fas fa-paper-plane"></i> Submit Survey
+                </button>
+            </div>
+
+        </form>
+
+        <!-- Success message-->
+        <div id="success-msg" class="success-msg" style="display:none;">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h2>Response Submitted!</h2>
+            <p>Thank you for completing the Book Reader Survey. Your answers have been recorded.</p>
+            <button type="button" class="submit-btn" onclick="resetForm()">
+                <i class="fas fa-redo"></i> Answer Survey Again
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <i class="fas fa-book-open"></i>
+        <p>Book Reader Survey &copy; 2025</p>
+    </footer>
+
+    <script>
+        /* Scroll*/
+        const reveals = document.querySelectorAll('.reveal');
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('visible');
+                    io.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        reveals.forEach(el => io.observe(el));
+
+        /* ── Form submit with timestamp ── */
+        function submitForm() {
+            // Stamp the current date/time before collecting form data
+            const now = new Date();
+            document.getElementById('timestamp-field').value =
+                now.toLocaleDateString('en-US', { year: 'numeric', month: '2-digit', day: '2-digit' }) +
+                ' ' +
+                now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+
+            const form = document.getElementById('sheet-form');
+            const btn = form.querySelector('.submit-btn');
+            const data = new FormData(form);
+
+            function setCheckboxGroup(name) {
+                const checked = form.querySelectorAll(`input[name="${name}"]:checked`);
+                const values = Array.from(checked).map(cb => cb.value).join(", ");
+
+                // overwrite with a single string
+                data.set(name, values);
+            }
+
+            setCheckboxGroup("data[Romance Fantasy Pick]");
+            setCheckboxGroup("data[Dark Romance Pick]");
+            setCheckboxGroup("data[Young Adult Pick]");
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+
+            fetch(form.action, { method: 'POST', body: data })
+                .then(() => {
+                    form.style.display = 'none';
+                    document.getElementById('success-msg').style.display = 'flex';
+                    window.scrollTo({ top: document.getElementById('success-msg').offsetTop - 60, behavior: 'smooth' });
+                })
+                .catch(() => {
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Survey';
+                    alert('Something went wrong. Please try again.');
+                });
+        }
+        function resetForm() {
+            const form = document.getElementById('sheet-form');
+            const btn = form.querySelector('.submit-btn');
+
+            // Reset form fields
+            form.reset();
+
+            // ✅ Re-enable button
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Survey';
+
+            // Switch views back
+            document.getElementById('success-msg').style.display = 'none';
+            form.style.display = 'block';
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+
+</html>
